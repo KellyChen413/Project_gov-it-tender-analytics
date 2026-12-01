@@ -67,3 +67,15 @@
 - 卡關一律開 GitHub Issue，標籤：`crawler`、`etl`、`api`、`dashboard`、`blocked`。
 - GitHub Projects 欄位：Todo、In Progress、Review、Done。
 - 每週日晚上 15 分鐘對齊，只檢查本週 WBS 是否如期完成。
+
+## 三、甘特圖（里程碑層級）
+
+![WBS 甘特圖](assets/wbs-gantt.svg)
+
+依規劃書 v1.1 的里程碑與 v1.2 的變動項目繪製。完整 WBS（`docs/pm/wbs.md`）尚未建立，建立後需依其內容更新此圖。
+
+## 四、風險矩陣
+
+![風險矩陣](assets/risk-matrix.svg)
+
+分數為可能性 × 影響度：15 分以上為高（立即執行 Plan B）、8–14 分為中（每週追蹤）、7 分以下為低。應變策略與決策時點以規劃書為準。
